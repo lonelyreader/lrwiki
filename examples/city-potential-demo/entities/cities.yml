@@ -1,0 +1,37 @@
+registry_id: cities
+version: 0.1.0
+entities:
+  - entity_id: city.cn.chengdu
+    type: city
+    name: Chengdu
+    aliases:
+      - Chengdu City
+    external_ids:
+      country: CN
+    status: active
+  - entity_id: city.cn.hangzhou
+    type: city
+    name: Hangzhou
+    aliases:
+      - Hangzhou City
+    external_ids:
+      country: CN
+    status: active
+  - entity_id: city.cn.wuhan
+    type: city
+    name: Wuhan
+    aliases:
+      - Wuhan City
+    external_ids:
+      country: CN
+    status: active
+  - entity_id: city.cn.xian
+    type: city
+    name: Xian
+    aliases:
+      - Xi'an
+      - Xi'an City
+    external_ids:
+      country: CN
+    status: active
+

@@ -1,0 +1,20 @@
+schema_id: claim
+version: 0.1.0
+required:
+  - claim_id
+  - subject_id
+  - predicate
+  - source_ids
+fields:
+  claim_id: stable claim ID
+  subject_id: entity ID
+  predicate: claim predicate or metric ID
+  value: literal value
+  unit: value unit
+  period: date, year, or range
+  confidence: high | medium | low
+  source_ids: list of source IDs
+  artifact_ids: list of raw artifact IDs
+  derived_from: list of claim IDs or dataset IDs
+  caveats: list of caveats
+

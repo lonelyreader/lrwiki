@@ -1,0 +1,20 @@
+visual_id: visual.city-potential.compare
+topic_id: city-potential
+type: matrix
+title: City Comparison
+data_inputs:
+  - data.views.city-potential.city-profiles
+dimensions:
+  - city_id
+  - year
+measures:
+  - city_potential_index
+  - economic_momentum_score
+  - population_gravity_score
+  - innovation_capacity_score
+  - livability_pressure_score
+source_attribution: required
+performance_budget:
+  max_rows: 200
+  max_payload_kb: 300
+

@@ -1,0 +1,31 @@
+registry_id: demo_sources
+version: 0.1.0
+sources:
+  - source_id: source.cn.nbs
+    name: National Bureau of Statistics of China
+    owner: National Bureau of Statistics of China
+    homepage_url: https://www.stats.gov.cn/
+    source_type: official
+    access_method: http
+    license_status: public
+    citation_required: true
+    trust_level: A
+    allowed_usage: summarize
+    crawl_policy:
+      frequency: manual
+      robots_checked: false
+      rate_limit: conservative
+  - source_id: source.cn.local-stat-bureaus
+    name: Local statistics bureaus in China
+    owner: Local government agencies
+    homepage_url: ""
+    source_type: official
+    access_method: http
+    license_status: public
+    citation_required: true
+    trust_level: A
+    allowed_usage: summarize
+    crawl_policy:
+      frequency: manual
+      robots_checked: false
+      rate_limit: conservative

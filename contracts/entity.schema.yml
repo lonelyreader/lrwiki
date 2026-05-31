@@ -1,0 +1,16 @@
+schema_id: entity
+version: 0.1.0
+required:
+  - entity_id
+  - type
+  - name
+fields:
+  entity_id: stable canonical ID
+  type: city | org | person | concept | metric | dataset | policy | other
+  name: canonical display name
+  aliases: list of aliases
+  external_ids: map of external identifiers
+  parent_id: optional parent entity
+  status: active | deprecated | merged
+  notes: short disambiguation notes
+

@@ -1,0 +1,20 @@
+schema_id: indicator
+version: 0.1.0
+required:
+  - indicator_id
+  - name
+  - unit
+  - direction
+fields:
+  indicator_id: stable indicator ID
+  name: display name
+  unit: unit
+  direction: higher_better | lower_better | neutral
+  formula_version: version string
+  formula: human-readable or executable formula reference
+  inputs: list of dataset columns or indicators
+  missing_policy: how missing values are handled
+  normalization: none | minmax | zscore | percentile | custom
+  source_priority: list of source IDs
+  caveats: list
+

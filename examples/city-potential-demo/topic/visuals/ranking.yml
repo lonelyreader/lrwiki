@@ -1,0 +1,19 @@
+visual_id: visual.city-potential.ranking
+topic_id: city-potential
+type: ranking
+title: City Potential Ranking
+data_inputs:
+  - data.views.city-potential.ranking
+dimensions:
+  - city_id
+  - year
+measures:
+  - city_potential_index
+  - economic_momentum_score
+  - population_gravity_score
+  - innovation_capacity_score
+source_attribution: required
+performance_budget:
+  max_rows: 200
+  max_payload_kb: 300
+

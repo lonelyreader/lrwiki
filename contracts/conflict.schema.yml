@@ -1,0 +1,18 @@
+schema_id: conflict
+version: 0.1.0
+required:
+  - conflict_id
+  - status
+  - items
+fields:
+  conflict_id: stable conflict ID
+  status: open | investigating | resolved | deprecated
+  items: list of claim IDs, page IDs, dataset IDs, or source IDs in conflict
+  topic_ids: related topic IDs
+  summary: short explanation of the contradiction
+  evidence: list of source refs or evidence notes
+  resolution: accepted | rejected | split_by_scope | split_by_time | unresolved
+  resolved_by: optional reviewer
+  resolved_at: ISO date
+  notes: reviewer notes
+

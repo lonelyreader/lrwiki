@@ -1,0 +1,20 @@
+schema_id: deliverable
+version: 0.1.0
+required:
+  - deliverable_id
+  - type
+  - audience
+  - status
+fields:
+  deliverable_id: stable deliverable ID
+  type: markdown | webpage | poster | slide_deck | diagram | dataset | other
+  title: display title
+  audience: self | public | client | internal | other
+  status: draft | reviewed | published | archived
+  work_package: related work package path
+  topic_ids: list of topic IDs
+  source_refs: list of source IDs or claim IDs
+  file_paths: list of output files
+  generated_at: ISO datetime
+  review_notes: summary of review status
+

@@ -1,0 +1,24 @@
+schema_id: source
+version: 0.1.0
+required:
+  - source_id
+  - name
+  - source_type
+  - trust_level
+  - allowed_usage
+fields:
+  source_id: stable source ID
+  name: source name
+  owner: publisher or maintainer
+  homepage_url: URL
+  source_type: official | media | academic | platform | manual | other
+  access_method: http | api | file | manual
+  license_status: public | restricted | unknown | paid
+  citation_required: boolean
+  trust_level: A | B | C | D
+  allowed_usage: quote | summarize | aggregate_only | internal_only
+  crawl_policy:
+    frequency: string
+    robots_checked: boolean
+    rate_limit: string
+

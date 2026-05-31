@@ -1,0 +1,29 @@
+pack_id: pack.city-potential.overview
+intent: compare
+budget_tokens: 6000
+required_sections:
+  - topic_definition
+  - metric_definitions
+  - city_facts
+  - source_citations
+  - known_gaps
+candidate_rules:
+  include_types:
+    - topic
+    - entity
+    - metric
+    - claim
+    - source-note
+  graph_depth: 2
+  require_citations: true
+  forbid_uncited_claims: true
+ranking:
+  rules:
+    - exact_entity_match
+    - metric_relevance
+    - recency
+    - source_authority
+known_gaps: []
+outputs:
+  format: markdown
+

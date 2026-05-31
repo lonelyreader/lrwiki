@@ -1,0 +1,18 @@
+schema_id: freshness
+version: 0.1.0
+required:
+  - review_id
+  - target_id
+  - target_type
+  - status
+fields:
+  review_id: stable review ID
+  target_id: page ID, claim ID, dataset ID, source ID, or topic ID
+  target_type: page | claim | dataset | source | topic | deliverable
+  status: fresh | stale | uncertain | archived
+  last_verified_at: ISO date
+  stale_after: ISO date
+  checked_sources: list of source IDs or URLs
+  action: none | update | deprecate | split | merge | needs_review
+  notes: review notes
+

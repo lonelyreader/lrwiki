@@ -1,0 +1,30 @@
+schema_id: page
+version: 0.1.0
+required:
+  - page_id
+  - type
+  - title
+  - status
+  - topic_ids
+  - entity_ids
+  - source_refs
+fields:
+  page_id: stable string, not derived from path
+  type: topic | entity | metric | dataset | visualization | note
+  title: human-readable title
+  slug: route-safe slug
+  status: draft | sourced | reviewed | published | deprecated | archived
+  topic_ids: list of topic IDs
+  entity_ids: list of entity IDs
+  claim_ids: list of claim IDs
+  source_refs: list of source IDs or claim IDs
+  updated_at: ISO date
+  last_verified_at: ISO date
+  aliases: list of alternate titles
+  tags: list of tags
+  links:
+    requires: list
+    supports: list
+    related: list
+    contradicts: list
+

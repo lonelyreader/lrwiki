@@ -1,0 +1,23 @@
+schema_id: context_pack
+version: 0.1.0
+required:
+  - pack_id
+  - intent
+  - candidate_rules
+  - required_sections
+fields:
+  pack_id: stable context pack ID
+  intent: answer | compare | summarize | build_visual | audit
+  budget_tokens: number
+  required_sections: list
+  candidate_rules:
+    include_types: list
+    graph_depth: number
+    require_citations: boolean
+    forbid_uncited_claims: boolean
+  ranking:
+    rules: list
+  known_gaps: list
+  outputs:
+    format: markdown | json
+

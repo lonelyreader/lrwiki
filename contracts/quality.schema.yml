@@ -1,0 +1,14 @@
+schema_id: quality
+version: 0.1.0
+required:
+  - gate_id
+  - applies_to
+  - severity
+fields:
+  gate_id: stable gate ID
+  applies_to: page | source | dataset | claim | topic | visual | context_pack
+  severity: block | warn | info
+  check: human-readable check description
+  failure_message: message to show when the check fails
+  owner: optional owner
+

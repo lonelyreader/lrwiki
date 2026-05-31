@@ -1,0 +1,39 @@
+topic_id: city-potential
+title: City Potential
+status: draft
+owner: ""
+scope:
+  entities:
+    - city
+  time_range: "2018-2026"
+  geography: "China"
+dependencies:
+  sources:
+    - source.cn.nbs
+    - source.cn.local-stat-bureaus
+  datasets:
+    - dataset.city_profile@draft
+    - dataset.city_population_yearly@draft
+    - dataset.city_economy_yearly@draft
+    - dataset.city_transport_yearly@draft
+    - dataset.city_innovation_yearly@draft
+  indicators:
+    - indicator.city_potential_index
+outputs:
+  wiki_pages:
+    - page.topic.city-potential
+    - page.metric.city-potential-index
+  visuals:
+    - visual.city-potential.ranking
+    - visual.city-potential.radar
+    - visual.city-potential.map
+    - visual.city-potential.compare
+  context_packs:
+    - pack.city-potential.overview
+quality_gates:
+  - page-schema-valid
+  - source-refs-resolve
+  - entity-ids-resolve
+  - formula-version-present
+  - visual-inputs-valid
+

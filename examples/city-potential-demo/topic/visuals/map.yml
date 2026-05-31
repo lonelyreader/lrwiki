@@ -1,0 +1,17 @@
+visual_id: visual.city-potential.map
+topic_id: city-potential
+type: map
+title: City Potential Map
+data_inputs:
+  - data.views.city-potential.city-profiles
+dimensions:
+  - city_id
+  - province
+  - region
+measures:
+  - city_potential_index
+source_attribution: required
+performance_budget:
+  max_rows: 400
+  max_payload_kb: 600
+

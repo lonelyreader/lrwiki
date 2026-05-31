@@ -1,0 +1,28 @@
+schema_id: dataset
+version: 0.1.0
+required:
+  - dataset_id
+  - layer
+  - domain
+  - grain
+  - version
+fields:
+  dataset_id: stable dataset ID
+  layer: raw | canonical | derived | view | topic_pack
+  domain: domain name
+  grain: entity-time grain, such as city-year
+  version: dataset version
+  schema_version: schema version
+  primary_entity_type: entity type
+  columns:
+    name: column name
+    type: string | number | integer | boolean | date | object
+    unit: optional unit
+    nullable: boolean
+    definition: field definition
+  provenance:
+    source_ids: list
+    raw_artifact_ids: list
+    transform_id: string
+  quality_status: pass | warn | fail
+

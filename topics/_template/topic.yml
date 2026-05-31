@@ -1,0 +1,22 @@
+topic_id: replace-me
+title: Replace Me
+status: draft
+owner: ""
+scope:
+  entities: []
+  time_range: ""
+  geography: ""
+dependencies:
+  sources: []
+  datasets: []
+  indicators: []
+outputs:
+  wiki_pages: []
+  visuals: []
+  context_packs: []
+quality_gates:
+  - page-schema-valid
+  - source-refs-resolve
+  - entity-ids-resolve
+  - visual-inputs-valid
+
